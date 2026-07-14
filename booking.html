@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | AquaWash Mobile Car Wash</title>
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container topbar">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">AW</span>
+          <span>AquaWash Mobile</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a class="active" href="booking.html">Booking</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container form-grid">
+          <div class="form-card reveal">
+            <h2>Book Your Wash</h2>
+            <p>Share your details and we will confirm your preferred service time.</p>
+            <form id="booking-form" novalidate>
+              <div class="form-row">
+                <label>
+                  Name
+                  <input type="text" name="name" placeholder="Your name" />
+                  <span class="error-text" data-error-for="name"></span>
+                </label>
+                <label>
+                  Phone Number
+                  <input type="tel" name="phone" placeholder="e.g. 555-0148" />
+                  <span class="error-text" data-error-for="phone"></span>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  Vehicle Type
+                  <select name="vehicle">
+                    <option value="">Select one</option>
+                    <option>Sedan</option>
+                    <option>SUV</option>
+                    <option>Truck</option>
+                    <option>Luxury</option>
+                  </select>
+                  <span class="error-text" data-error-for="vehicle"></span>
+                </label>
+                <label>
+                  Address
+                  <input type="text" name="address" placeholder="Service address" />
+                  <span class="error-text" data-error-for="address"></span>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  Preferred Date
+                  <input type="date" name="date" />
+                  <span class="error-text" data-error-for="date"></span>
+                </label>
+                <label>
+                  Preferred Time
+                  <input type="time" name="time" />
+                  <span class="error-text" data-error-for="time"></span>
+                </label>
+              </div>
+              <label>
+                Additional Notes
+                <textarea name="notes" placeholder="Tell us about your vehicle or special requests"></textarea>
+              </label>
+              <button class="btn btn-primary" type="submit">Submit Booking</button>
+              <p id="form-success" class="error-text"></p>
+            </form>
+          </div>
+          <div class="contact-card reveal">
+            <h3>Booking Notes</h3>
+            <p>We offer same-day availability for select areas and can accommodate recurring weekly or monthly appointments.</p>
+            <br />
+            <p><strong>Service Area:</strong> Downtown, Sasa, Deca Homes Indangan, Nearby areas</p>
+            <p><strong>Response Time:</strong> Within 1 business hour</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <p>© 2026 AquaWash Mobile Car Wash</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+          <a href="https://x.com" target="_blank" rel="noreferrer">Twitter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+     </body>
+</html>
